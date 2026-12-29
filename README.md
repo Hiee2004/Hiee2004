@@ -24,13 +24,19 @@
 ## ⚙️ `> tech --stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,docker,git,github,githubactions,flutter,dart,cpp,vscode,visualstudio&theme=dark&perline=11" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,redis,docker,git,github,githubactions,postman,flutter,dart,cpp,vscode,visualstudio&theme=dark&perline=13" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/ASP.NET_Core_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/Entity_Framework_Core-0d1117?style=for-the-badge&logo=dotnet&logoColor=00f5ff" />
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/xUnit-5E1F87?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
 </p>
 
